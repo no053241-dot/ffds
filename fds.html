@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <title>חלון אישור</title>
+</head>
+<body>
+
+  <button onclick="askUser()">לחץ כאן</button>
+
+  <script>
+    function askUser() {
+      let result = confirm("האם אתה בטוח שברצונך להמשיך?");
+      
+      if (result) {
+        alert("לחצת על אישור 👍");
+      } else {
+        alert("לחצת על ביטול ❌");
+      }
+    }
+  </script>
+
+</body>
+</html>
